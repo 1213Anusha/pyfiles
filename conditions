@@ -1,0 +1,94 @@
+#prgm 1
+'''x, y = 4, -3
+if x > 0 and y > 0:
+     print("Point is in the first quadrant")
+elif x < 0 and y > 0:
+     print("Point is in the second quadrant")
+elif x > 0 and y < 0:
+     print("Point is in the fourth quadrant")
+else:
+     print("Piont is on the origin or one of the axes")
+
+#prgm 2
+import math 
+num = 20
+sqrt = math.sqrt(num)
+if sqrt == int(sqrt):
+    print(f"{num} is a perfect square")
+else:
+    print(f"{num} is not a perfect square")'''
+
+#prgm 3
+'''string = "Madam"
+if string == string[::-1]:
+    print("palindromme")
+else:
+    print("Not a Palindrome")'''
+
+#prgm 4
+'''num = 29
+if num > 1:
+    for i in range(2, num):
+        if (num % i) == 0:
+            print(num, "is not a prime number")
+            break
+        else:
+            print(num, "is a prime number")
+    else:
+        print(num, "is not a prime number")'''
+
+#prgm 5
+'''num = 29
+if num > 1:
+    for i in range(2, num):
+        if (num % i) == 0:
+            print(num, "is not a prime number")
+            break
+        else:
+            print(num, "is a prime number")
+else:
+    print(num, "is not a prime number")'''
+
+#prgm 6
+'''a = 10
+b = 20
+c = 5
+if a < b and a < c:
+    print("a is the smallest")
+elif b < a and b < c:
+    print("b is the smallest")
+else:
+    print("c is the smallest")'''
+
+#prgm 7
+'''year = 1900
+if year % 100 == 0:
+    print(f"{year} is a century year")
+else:
+    print(f"{year} is not a century year")'''
+
+#prgm 8
+'''char = 'A'
+if 'A' <= char <= 'Z':
+    print("Uppercase letter")
+elif 'a' <= char <= 'z':
+    print("Lowercase letter")
+else:
+    print("Not a letter")'''
+
+#prgm 9
+'''num = 30
+if 10 <= num <=20:
+    print(f"{num} is between 10 and 20")
+else:
+    print(f"{num} is not between 10 and 20")'''
+
+#prgm 10
+age = 18
+has_license = False
+if age >= 10 and has_license:
+    print("Can drive")
+elif age < 18:
+    print("Too young to drive")
+else:
+    print("cannot drive without a license")

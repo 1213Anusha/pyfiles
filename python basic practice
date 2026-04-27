@@ -1,0 +1,56 @@
+#prgm 1
+'''x = 5
+print(type(x))
+
+x = "Hello world"
+print(type(x))'''
+
+#prgm 3
+'''x = 20.5
+print(type(x))'''
+
+#prgm 5
+'''x = 1j
+print(type(x))'''
+
+#prgm 6
+'''x = ("apple", "banana", "cherry")
+print(type(x))'''
+
+#prgm 7
+'''x = range(6)
+print(type(x))'''
+
+#prgm 8
+'''x = {"name" : "John", "age" : 36}
+print(type(x))'''
+
+#prgm 10
+'''x = {"apple", "banana", "cherry"}
+print(type(x))'''
+
+#prgm 11
+'''x = frozenset({"apple", "banana", "cherry"})
+print(type(x))'''
+
+#prgm 12
+'''x = True
+print(type(x))'''
+
+#prgm 13
+'''x = b"Hello"
+print(type(x))'''
+
+#prgm 14
+'''x = bytearray(5)
+print(type(x))'''
+
+#prgm 15
+'''x = memoryview(bytes(5))
+print(type(x))'''
+
+#prgm 16
+x = None
+print(type(x))
+
+
